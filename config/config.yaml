@@ -1,0 +1,8 @@
+dev:
+  server: 127.0.0.1
+  port: 1433
+  database: Retail
+  user: sa
+  password: admin@123
+  encrypt: false
+  trustServerCertificate: true
